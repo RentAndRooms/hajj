@@ -1,0 +1,76 @@
+C:\laragon\www\rentandroom\hajj(master -> origin)
+λ git log --oneline
+dea8d00 (HEAD -> master, origin/main) remove stript api key from task_done file
+930ea87 add db sql to root of the project
+258b31f (origin/master, origin/HEAD) remote unlink from package delete function
+5c30904 make users lower case in user password create migrations file
+c267891 add install middleare
+:...skipping...
+dea8d00 (HEAD -> master, origin/main) remove stript api key from task_done file
+930ea87 add db sql to root of the project
+258b31f (origin/master, origin/HEAD) remote unlink from package delete function
+5c30904 make users lower case in user password create migrations file
+c267891 add install middleare
+dea8d00 (HEAD -> master, origin/main) remove stript api key from task_done file
+930ea87 add db sql to root of the project
+258b31f (origin/master, origin/HEAD) remote unlink from package delete function
+5c30904 make users lower case in user password create migrations file
+c267891 add install middleare
+140760b remove install middleware
+f025397 modify composer json file
+b9d567e User booking and dashboard done
+dea8d00 (HEAD -> master, origin/main) remove stript api key from task_done file
+930ea87 add db sql to root of the project
+258b31f (origin/master, origin/HEAD) remote unlink from package delete function
+5c30904 make users lower case in user password create migrations file
+c267891 add install middleare
+140760b remove install middleware
+f025397 modify composer json file
+b9d567e User booking and dashboard done
+127a465 fixed all
+dea8d00 (HEAD -> master, origin/main) remove stript api key from task_done file
+930ea87 add db sql to root of the project
+258b31f (origin/master, origin/HEAD) remote unlink from package delete function
+5c30904 make users lower case in user password create migrations file
+c267891 add install middleare
+140760b remove install middleware
+f025397 modify composer json file
+b9d567e User booking and dashboard done
+127a465 fixed all
+e005a32 show
+:...skipping...
+dea8d00 (HEAD -> master, origin/main) remove stript api key from task_done file
+930ea87 add db sql to root of the project
+258b31f (origin/master, origin/HEAD) remote unlink from package delete function
+5c30904 make users lower case in user password create migrations file
+c267891 add install middleare
+140760b remove install middleware
+f025397 modify composer json file
+b9d567e User booking and dashboard done
+127a465 fixed all
+e005a32 show
+~
+(END)...skipping...
+dea8d00 (HEAD -> master, origin/main) remove stript api key from task_done file
+930ea87 add db sql to root of the project
+258b31f (origin/master, origin/HEAD) remote unlink from package delete function
+5c30904 make users lower case in user password create migrations file
+c267891 add install middleare
+140760b remove install middleware
+f025397 modify composer json file
+b9d567e User booking and dashboard done
+127a465 fixed all
+e005a32 show
+~
+~
+(END)...skipping...
+dea8d00 (HEAD -> master, origin/main) remove stript api key from task_done file
+930ea87 add db sql to root of the project
+258b31f (origin/master, origin/HEAD) remote unlink from package delete function
+5c30904 make users lower case in user password create migrations file
+c267891 add install middleare
+140760b remove install middleware
+f025397 modify composer json file
+b9d567e User booking and dashboard done
+127a465 fixed all
+e005a32 show
